@@ -1,0 +1,68 @@
+import type { Weather } from './weatherSchema'
+
+export const mockWeatherList: Weather[] = [
+  {
+    city: 'Tokyo',
+    country: 'Japan',
+    localtime: '2026-07-08 17:00',
+    temperatureCelsius: 31,
+    conditionText: '晴れ',
+    conditionIcon: '☀️',
+    humidity: 58,
+    windKph: 14,
+  },
+  {
+    city: 'Osaka',
+    country: 'Japan',
+    localtime: '2026-07-08 17:00',
+    temperatureCelsius: 32,
+    conditionText: 'くもり',
+    conditionIcon: '☁️',
+    humidity: 64,
+    windKph: 11,
+  },
+  {
+    city: 'Sapporo',
+    country: 'Japan',
+    localtime: '2026-07-08 17:00',
+    temperatureCelsius: 24,
+    conditionText: '小雨',
+    conditionIcon: '🌧️',
+    humidity: 71,
+    windKph: 9,
+  },
+  {
+    city: 'London',
+    country: 'United Kingdom',
+    localtime: '2026-07-08 09:00',
+    temperatureCelsius: 19,
+    conditionText: '雨',
+    conditionIcon: '🌦️',
+    humidity: 82,
+    windKph: 18,
+  },
+  {
+    city: 'New York',
+    country: 'United States',
+    localtime: '2026-07-08 04:00',
+    temperatureCelsius: 27,
+    conditionText: '晴れ時々くもり',
+    conditionIcon: '⛅',
+    humidity: 66,
+    windKph: 16,
+  },
+]
+
+export const cityAliases: Record<string, string> = {
+  tokyo: 'tokyo',
+  東京: 'tokyo',
+  osaka: 'osaka',
+  大阪: 'osaka',
+  sapporo: 'sapporo',
+  札幌: 'sapporo',
+  london: 'london',
+  ロンドン: 'london',
+  'new york': 'new york',
+  ny: 'new york',
+  ニューヨーク: 'new york',
+}
